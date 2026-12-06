@@ -1,0 +1,15 @@
+
+# Find all triplets with a target sum
+
+tup = tuple(map(int, input("Enter elements: ").split()))
+target = int(input("Enter target: "))
+
+result = []
+
+for i in range(len(tup)):
+    for j in range(i):
+        for k in range(j):
+            if tup[i] + tup[j] + tup[k] == target:
+                result.append((tup[k], tup[j], tup[i]))
+
+print("Triplets:", tuple(result))
